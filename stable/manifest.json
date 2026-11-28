@@ -1,0 +1,14 @@
+{
+  "app": "Sandbox HLM MMOK",
+  "channel": "stable",
+  "version": "v51",
+  "notes": "1 projet = 1 region, import OSM",
+  "build": 1795874388979,
+  "date": "2026-11-28T13:59:48.979Z",
+  "files": {
+    "index.html": {
+      "sha256": "6833b1a3e00663df4ba72e4628e0a129c51a6c34544ca7f1ce783859d8899359",
+      "size": 1339573
+    }
+  }
+}
