@@ -1,14 +1,14 @@
 {
   "app": "Sandbox HLM MMOK",
   "channel": "beta",
-  "version": "v55",
-  "notes": "routes a main levee (trace libre lisse, raccord aux parcelles)",
-  "build": 1796235208232,
-  "date": "2026-12-02T18:13:28.232Z",
+  "version": "v56",
+  "notes": "eclairage - soleil plus fort et ombres 4096, disque solaire et halo, lampadaires eclairants la nuit, herbe moins saturee",
+  "build": 1796236083605,
+  "date": "2026-12-02T18:28:03.605Z",
   "files": {
     "index.html": {
-      "sha256": "5185e58f0840015f56182270fc43fb876ebba19d1f592ec744f92325bdf4751f",
-      "size": 1360842
+      "sha256": "5e59ecd62a59d2c9f67c234a64107f11c0866b0c368e9aea44d8e0485f3a7527",
+      "size": 1363116
     },
     "vendor/leaflet/images/layers-2x.png": {
       "sha256": "066daca850d8ffbef007af00b06eac0015728dee279c51f3cb6c716df7c42edf",
