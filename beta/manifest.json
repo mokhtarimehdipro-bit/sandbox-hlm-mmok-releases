@@ -1,14 +1,14 @@
 {
   "app": "Sandbox HLM MMOK",
   "channel": "beta",
-  "version": "v56",
-  "notes": "eclairage - soleil plus fort et ombres 4096, disque solaire et halo, lampadaires eclairants la nuit, herbe moins saturee",
-  "build": 1796236083605,
-  "date": "2026-12-02T18:28:03.605Z",
+  "version": "v57",
+  "notes": "croisement de routes - choix carrefour, pont ou tunnel (outil Tracer et main levee)",
+  "build": 1796238496763,
+  "date": "2026-12-02T19:08:16.763Z",
   "files": {
     "index.html": {
-      "sha256": "5e59ecd62a59d2c9f67c234a64107f11c0866b0c368e9aea44d8e0485f3a7527",
-      "size": 1363116
+      "sha256": "b60bd6abb0c9142257b9adf7e70287e487092b08cbe0f182d3a264d8dc052b17",
+      "size": 1368859
     },
     "vendor/leaflet/images/layers-2x.png": {
       "sha256": "066daca850d8ffbef007af00b06eac0015728dee279c51f3cb6c716df7c42edf",
