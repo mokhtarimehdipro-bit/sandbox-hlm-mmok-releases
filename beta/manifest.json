@@ -1,14 +1,14 @@
 {
   "app": "Sandbox HLM MMOK",
   "channel": "beta",
-  "version": "v54",
-  "notes": "textures photographiques (herbe, asphalte, beton, terre), occlusion ambiante GTAO, etalonnage",
-  "build": 1796234727509,
-  "date": "2026-12-02T18:05:27.509Z",
+  "version": "v55",
+  "notes": "routes a main levee (trace libre lisse, raccord aux parcelles)",
+  "build": 1796235208232,
+  "date": "2026-12-02T18:13:28.232Z",
   "files": {
     "index.html": {
-      "sha256": "4ba16e73c069166a8b4a04128579757df2c9bd5f1843debc967234e7ce035799",
-      "size": 1356847
+      "sha256": "5185e58f0840015f56182270fc43fb876ebba19d1f592ec744f92325bdf4751f",
+      "size": 1360842
     },
     "vendor/leaflet/images/layers-2x.png": {
       "sha256": "066daca850d8ffbef007af00b06eac0015728dee279c51f3cb6c716df7c42edf",
