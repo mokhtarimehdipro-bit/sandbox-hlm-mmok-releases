@@ -1,14 +1,14 @@
 {
   "app": "Sandbox HLM MMOK",
   "channel": "beta",
-  "version": "v58",
-  "notes": "ponts sans pile sur les routes, tunnels modelises (tranchee ouverte, tetes de tunnel)",
-  "build": 1796239200150,
-  "date": "2026-12-02T19:20:00.150Z",
+  "version": "v59",
+  "notes": "style OPAC 1950 en relief 3D, ponts/tunnels refuses proprement, raccords automatiques, routes plus realistes",
+  "build": 1796243257985,
+  "date": "2026-12-02T20:27:37.985Z",
   "files": {
     "index.html": {
-      "sha256": "4174b000788852886b29c28d18f367d9e533beb0dc5d02afcc3bb0e542cc500c",
-      "size": 1371442
+      "sha256": "ff983969e5de69dcef7177c0a68d55dcc15c2159b51570a1475dcf30284c8ff1",
+      "size": 1427501
     },
     "vendor/leaflet/images/layers-2x.png": {
       "sha256": "066daca850d8ffbef007af00b06eac0015728dee279c51f3cb6c716df7c42edf",
@@ -59,8 +59,12 @@
       "size": 32203
     },
     "assets/kit/opac50.glb": {
-      "sha256": "550f6da4da99ee6a9b914bf6bd80e705d8720d47e8d829d40947f238ca1d0724",
-      "size": 179236
+      "sha256": "6ac4d23bbdc536755d5a2e80b532ee6107688644cc39167f06060aa57f39150a",
+      "size": 177432
+    },
+    "assets/kit/opac50.json": {
+      "sha256": "f168f006da7287e062f54cb08dcf0b15c618f980e33dfc4ff6b5a01d4ad5151d",
+      "size": 54059
     },
     "assets/tex/asphalt_02/asphalt_02_diff_1k.jpg": {
       "sha256": "1aa5ce99f58a625c71d48cfc3e68b65ca85ccb00f39e045c0a928608a0ea25ed",
