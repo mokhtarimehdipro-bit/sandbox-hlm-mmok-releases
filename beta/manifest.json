@@ -1,14 +1,110 @@
 {
   "app": "Sandbox HLM MMOK",
   "channel": "beta",
-  "version": "v51",
-  "notes": "1 projet = 1 region, import OSM",
-  "build": 1795874385208,
-  "date": "2026-11-28T13:59:45.208Z",
+  "version": "v52",
+  "notes": "executable autonome - bibliotheques embarquees (plus de CDN), support des assets (textures, modeles)",
+  "build": 1796229788629,
+  "date": "2026-12-02T16:43:08.629Z",
   "files": {
     "index.html": {
-      "sha256": "6833b1a3e00663df4ba72e4628e0a129c51a6c34544ca7f1ce783859d8899359",
-      "size": 1339573
+      "sha256": "050541d2f26b3a9a7bbf8f89758a4c67e96da6c30967b16b4b891d5716df8834",
+      "size": 1338915
+    },
+    "vendor/leaflet/images/layers-2x.png": {
+      "sha256": "066daca850d8ffbef007af00b06eac0015728dee279c51f3cb6c716df7c42edf",
+      "size": 1259
+    },
+    "vendor/leaflet/images/layers.png": {
+      "sha256": "1dbbe9d028e292f36fcba8f8b3a28d5e8932754fc2215b9ac69e4cdecf5107c6",
+      "size": 696
+    },
+    "vendor/leaflet/images/marker-icon-2x.png": {
+      "sha256": "00179c4c1ee830d3a108412ae0d294f55776cfeb085c60129a39aa6fc4ae2528",
+      "size": 2464
+    },
+    "vendor/leaflet/images/marker-icon.png": {
+      "sha256": "574c3a5cca85f4114085b6841596d62f00d7c892c7b03f28cbfa301deb1dc437",
+      "size": 1466
+    },
+    "vendor/leaflet/images/marker-shadow.png": {
+      "sha256": "264f5c640339f042dd729062cfc04c17f8ea0f29882b538e3848ed8f10edb4da",
+      "size": 618
+    },
+    "vendor/leaflet/leaflet.css": {
+      "sha256": "a7837102824184820dfa198d1ebcd109ff6d0ff9a2672a074b9a1b4d147d04c6",
+      "size": 14806
+    },
+    "vendor/leaflet/leaflet.js": {
+      "sha256": "db49d009c841f5ca34a888c96511ae936fd9f5533e90d8b2c4d57596f4e5641a",
+      "size": 147552
+    },
+    "vendor/tailwind.js": {
+      "sha256": "176e894661aa9cdc9a5cba6c720044cbbf7b8bd80d1c9a142a7c24b1b6c50d15",
+      "size": 407279
+    },
+    "vendor/three-r128/controls/OrbitControls.js": {
+      "sha256": "02bb4ade710f3e607329e37a21f098bc3ac70eb6e33daf8a65e79f4db785e7b2",
+      "size": 26375
+    },
+    "vendor/three-r128/exporters/GLTFExporter.js": {
+      "sha256": "a228cae09518e5034600a1aec65c3b3453f706f8943e542721c63c5e5727499c",
+      "size": 57871
+    },
+    "vendor/three-r128/loaders/RGBELoader.js": {
+      "sha256": "f6ba8cf5df528f1fd38b749d46cd7799a40b80d4eb1a5c5c072d31b1eae7f816",
+      "size": 12572
+    },
+    "vendor/three-r128/math/SimplexNoise.js": {
+      "sha256": "eaab4ae3184e1a74a4983ffe8e4afe828e63fe4f837717cc44cb5e68727e4d3d",
+      "size": 14696
+    },
+    "vendor/three-r128/postprocessing/EffectComposer.js": {
+      "sha256": "4fc320fa3185847797332bc2b0125b1a39b9cf5fc4170a2f180cfa54fb057a2b",
+      "size": 6271
+    },
+    "vendor/three-r128/postprocessing/MaskPass.js": {
+      "sha256": "32a23fb5a0786e14a82de9de5cd6c6405928e98568e286d38631f26e3172ef03",
+      "size": 2193
+    },
+    "vendor/three-r128/postprocessing/RenderPass.js": {
+      "sha256": "57a549b2d6a947cddf0385a804dc70c3b2d155663d908e99e35d42274b3878be",
+      "size": 1746
+    },
+    "vendor/three-r128/postprocessing/ShaderPass.js": {
+      "sha256": "2e64890b8e4c4dafcfd796d5c84877f2ad36a101c83263211c500ec40eaf1240",
+      "size": 1416
+    },
+    "vendor/three-r128/postprocessing/SSAOPass.js": {
+      "sha256": "19134f19e564199311962acfab4bbaf17284ed93eebb5697305805aeb76f6db0",
+      "size": 12292
+    },
+    "vendor/three-r128/postprocessing/UnrealBloomPass.js": {
+      "sha256": "1ed342b273e9b077a3e92e5caeecd45043f03071306c696564d5b53f0562dced",
+      "size": 12612
+    },
+    "vendor/three-r128/shaders/CopyShader.js": {
+      "sha256": "6b5da4fe3b410286974590885f82fe4a446f25c728f7d6c888e2a2a331333949",
+      "size": 606
+    },
+    "vendor/three-r128/shaders/FXAAShader.js": {
+      "sha256": "0ea1d37b0b4568fd26aad86e9abd5c6fc77021c04a7cff5326517ae819c96e41",
+      "size": 46034
+    },
+    "vendor/three-r128/shaders/LuminosityHighPassShader.js": {
+      "sha256": "00ed0682e61ca207d9c62298269472d6d4eedd9d33528400e7cbc633da8544da",
+      "size": 1228
+    },
+    "vendor/three-r128/shaders/SSAOShader.js": {
+      "sha256": "5d83ca46be72857c56dc8d2ba778cef4b77da58412aac8e84a872c0fb2ccab8e",
+      "size": 6515
+    },
+    "vendor/three-r128/three.min.js": {
+      "sha256": "9274bbcec8d96168626c732b5d31c775aa8cfb7eaa0599bec0c175908a2c1ce2",
+      "size": 603445
+    },
+    "vendor/tween.umd.js": {
+      "sha256": "db113f39dfb2ad0f454772d9cea935c8d334f3cd2ccb2ba61d21bee9f60917a5",
+      "size": 32203
     }
   }
 }
