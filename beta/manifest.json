@@ -1,14 +1,14 @@
 {
   "app": "Sandbox HLM MMOK",
   "channel": "beta",
-  "version": "v53",
-  "notes": "moteur 3D three.js r187 (au lieu de r128), rendu identique, base pour le nouvel eclairage",
-  "build": 1796233456098,
-  "date": "2026-12-02T17:44:16.098Z",
+  "version": "v54",
+  "notes": "textures photographiques (herbe, asphalte, beton, terre), occlusion ambiante GTAO, etalonnage",
+  "build": 1796234727509,
+  "date": "2026-12-02T18:05:27.509Z",
   "files": {
     "index.html": {
-      "sha256": "cc310cd3374b99c4630b39ad1c3f9f3f9519ee9964bd1054cd8b377799313a0b",
-      "size": 1339022
+      "sha256": "4ba16e73c069166a8b4a04128579757df2c9bd5f1843debc967234e7ce035799",
+      "size": 1356847
     },
     "vendor/leaflet/images/layers-2x.png": {
       "sha256": "066daca850d8ffbef007af00b06eac0015728dee279c51f3cb6c716df7c42edf",
@@ -57,6 +57,42 @@
     "vendor/tween.umd.js": {
       "sha256": "db113f39dfb2ad0f454772d9cea935c8d334f3cd2ccb2ba61d21bee9f60917a5",
       "size": 32203
+    },
+    "assets/tex/asphalt_02/asphalt_02_diff_1k.jpg": {
+      "sha256": "1aa5ce99f58a625c71d48cfc3e68b65ca85ccb00f39e045c0a928608a0ea25ed",
+      "size": 731707
+    },
+    "assets/tex/asphalt_02/asphalt_02_nor_gl_1k.jpg": {
+      "sha256": "42a1c381b53204e83a982db2864479a30bc127bbdeebb1006f8ee51bff099df3",
+      "size": 1240122
+    },
+    "assets/tex/brown_mud_dry/brown_mud_dry_diff_1k.jpg": {
+      "sha256": "a56281b644de614787340f3db45e28d2f72ec32fc19a442f99002bae0ab11398",
+      "size": 920456
+    },
+    "assets/tex/brown_mud_dry/brown_mud_dry_nor_gl_1k.jpg": {
+      "sha256": "4dd82ecb3e810d4de49d34c7d6cc30152129434a58b3bd786bc9952bc8874877",
+      "size": 1539092
+    },
+    "assets/tex/concrete_floor_02/concrete_floor_02_diff_1k.jpg": {
+      "sha256": "6db84a6d87dc50508b9d134d6fbd2b7e876b8081a5f43a118a249ca18de73af5",
+      "size": 776097
+    },
+    "assets/tex/concrete_floor_02/concrete_floor_02_nor_gl_1k.jpg": {
+      "sha256": "fcda391b57a816d646ae15544688be53790478da5cd48dbe514b3c6901415e61",
+      "size": 192757
+    },
+    "assets/tex/leafy_grass/leafy_grass_diff_1k.jpg": {
+      "sha256": "cfa40bc9d9417d1852db8753a8d5917f110c40101179f63543c382e39bc05e4a",
+      "size": 1195394
+    },
+    "assets/tex/leafy_grass/leafy_grass_nor_gl_1k.jpg": {
+      "sha256": "832328216adc0a7e1f70a31d5ee48c9ab7f2152d83816122736cf42ac4b2ebd6",
+      "size": 1466049
+    },
+    "assets/tex/LICENCE.txt": {
+      "sha256": "c96720fb402712835a801bee0fa4f5ff1c52b6be3a655b65bcc68e51252969d0",
+      "size": 189
     }
   }
 }
