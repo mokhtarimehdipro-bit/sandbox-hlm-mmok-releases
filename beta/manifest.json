@@ -1,14 +1,14 @@
 {
   "app": "Sandbox HLM MMOK",
   "channel": "beta",
-  "version": "v57",
-  "notes": "croisement de routes - choix carrefour, pont ou tunnel (outil Tracer et main levee)",
-  "build": 1796238496763,
-  "date": "2026-12-02T19:08:16.763Z",
+  "version": "v58",
+  "notes": "ponts sans pile sur les routes, tunnels modelises (tranchee ouverte, tetes de tunnel)",
+  "build": 1796239200150,
+  "date": "2026-12-02T19:20:00.150Z",
   "files": {
     "index.html": {
-      "sha256": "b60bd6abb0c9142257b9adf7e70287e487092b08cbe0f182d3a264d8dc052b17",
-      "size": 1368859
+      "sha256": "4174b000788852886b29c28d18f367d9e533beb0dc5d02afcc3bb0e542cc500c",
+      "size": 1371442
     },
     "vendor/leaflet/images/layers-2x.png": {
       "sha256": "066daca850d8ffbef007af00b06eac0015728dee279c51f3cb6c716df7c42edf",
@@ -57,6 +57,10 @@
     "vendor/tween.umd.js": {
       "sha256": "db113f39dfb2ad0f454772d9cea935c8d334f3cd2ccb2ba61d21bee9f60917a5",
       "size": 32203
+    },
+    "assets/kit/opac50.glb": {
+      "sha256": "550f6da4da99ee6a9b914bf6bd80e705d8720d47e8d829d40947f238ca1d0724",
+      "size": 179236
     },
     "assets/tex/asphalt_02/asphalt_02_diff_1k.jpg": {
       "sha256": "1aa5ce99f58a625c71d48cfc3e68b65ca85ccb00f39e045c0a928608a0ea25ed",
