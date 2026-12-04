@@ -1,14 +1,14 @@
 {
   "app": "Sandbox HLM MMOK",
   "channel": "beta",
-  "version": "v59.1",
-  "notes": "dossier Drive - l'executable utilise 10 - Sandbox HLM MMOK comme la version web (ancien dossier racine deplace dedans)",
-  "build": 1796368269540,
-  "date": "2026-12-04T07:11:09.540Z",
+  "version": "v60",
+  "notes": "rendu plus realiste - arbres en vraies feuilles, herbe naturelle (fin du vert citron), fenetres en creux avec ombres sur toutes les facades",
+  "build": 1796369393900,
+  "date": "2026-12-04T07:29:53.900Z",
   "files": {
     "index.html": {
-      "sha256": "ff983969e5de69dcef7177c0a68d55dcc15c2159b51570a1475dcf30284c8ff1",
-      "size": 1427501
+      "sha256": "342d0754751ab3bd1fbe455f0b782eb6617192abb6b052aee8e3bfbde72b5d97",
+      "size": 1447866
     },
     "vendor/leaflet/images/layers-2x.png": {
       "sha256": "066daca850d8ffbef007af00b06eac0015728dee279c51f3cb6c716df7c42edf",
