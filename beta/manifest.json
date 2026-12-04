@@ -1,14 +1,14 @@
 {
   "app": "Sandbox HLM MMOK",
   "channel": "beta",
-  "version": "v61.2",
-  "notes": "routes a main levee - boucles interdites (le trace ne peut plus se recouper), installateur 1.0.2",
-  "build": 1796372487013,
-  "date": "2026-12-04T08:21:27.013Z",
+  "version": "v61.3",
+  "notes": "main levee - jonctions automatiques proposees (cercle referme, bout raccorde au trace), exe 1.0.3 mis a jour dans le Drive a chaque deploiement",
+  "build": 1796373900683,
+  "date": "2026-12-04T08:45:00.683Z",
   "files": {
     "index.html": {
-      "sha256": "cec63268f34c4b74f663a12b698f4694e8ac787dba3b993c3160e31db52798f6",
-      "size": 1464781
+      "sha256": "3616bab7256bd325a3981ef637da7779e78f19b56d930cba9d152c0087cf329b",
+      "size": 1469005
     },
     "vendor/leaflet/images/layers-2x.png": {
       "sha256": "066daca850d8ffbef007af00b06eac0015728dee279c51f3cb6c716df7c42edf",
