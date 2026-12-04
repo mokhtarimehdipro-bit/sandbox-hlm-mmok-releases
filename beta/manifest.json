@@ -1,10 +1,10 @@
 {
   "app": "Sandbox HLM MMOK",
   "channel": "beta",
-  "version": "v59",
-  "notes": "style OPAC 1950 en relief 3D, ponts/tunnels refuses proprement, raccords automatiques, routes plus realistes",
-  "build": 1796243257985,
-  "date": "2026-12-02T20:27:37.985Z",
+  "version": "v59.1",
+  "notes": "dossier Drive - l'executable utilise 10 - Sandbox HLM MMOK comme la version web (ancien dossier racine deplace dedans)",
+  "build": 1796368269540,
+  "date": "2026-12-04T07:11:09.540Z",
   "files": {
     "index.html": {
       "sha256": "ff983969e5de69dcef7177c0a68d55dcc15c2159b51570a1475dcf30284c8ff1",
