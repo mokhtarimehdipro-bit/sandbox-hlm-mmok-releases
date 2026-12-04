@@ -1,14 +1,14 @@
 {
   "app": "Sandbox HLM MMOK",
   "channel": "beta",
-  "version": "v61",
-  "notes": "facades en vraie 3D pour tous les styles (fenetres percees, appuis, volets, garde-corps), murs, toits et trottoirs en textures photo CC0, trottoirs sureleves avec bordures",
-  "build": 1796370680589,
-  "date": "2026-12-04T07:51:20.589Z",
+  "version": "v61.1",
+  "notes": "ardoises plus sombres et realistes",
+  "build": 1796370778574,
+  "date": "2026-12-04T07:52:58.574Z",
   "files": {
     "index.html": {
-      "sha256": "c2910cd85a6a9f5247de36466d2336b3ed7de16990b6411dbeb3b7dd588faa07",
-      "size": 1463587
+      "sha256": "9aa6db608f0c2b05fde7b9fdfb5b987a418240e080003953234f646380ff5f2c",
+      "size": 1463598
     },
     "vendor/leaflet/images/layers-2x.png": {
       "sha256": "066daca850d8ffbef007af00b06eac0015728dee279c51f3cb6c716df7c42edf",
