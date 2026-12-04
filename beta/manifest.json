@@ -1,14 +1,14 @@
 {
   "app": "Sandbox HLM MMOK",
   "channel": "beta",
-  "version": "v61.1",
-  "notes": "ardoises plus sombres et realistes",
-  "build": 1796370778574,
-  "date": "2026-12-04T07:52:58.574Z",
+  "version": "v61.2",
+  "notes": "routes a main levee - boucles interdites (le trace ne peut plus se recouper), installateur 1.0.2",
+  "build": 1796372487013,
+  "date": "2026-12-04T08:21:27.013Z",
   "files": {
     "index.html": {
-      "sha256": "9aa6db608f0c2b05fde7b9fdfb5b987a418240e080003953234f646380ff5f2c",
-      "size": 1463598
+      "sha256": "cec63268f34c4b74f663a12b698f4694e8ac787dba3b993c3160e31db52798f6",
+      "size": 1464781
     },
     "vendor/leaflet/images/layers-2x.png": {
       "sha256": "066daca850d8ffbef007af00b06eac0015728dee279c51f3cb6c716df7c42edf",
